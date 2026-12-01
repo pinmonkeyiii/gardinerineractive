@@ -1,3 +1,4 @@
+import AmazonAuthorLink from "./AmazonAuthorLink";
 import React from "react";
 import authorPhoto from "/public/author-photo.png";
 
@@ -14,11 +15,14 @@ export default function About() {
                 B. Cole Gardiner is a software development manager by day and a storyteller by night. Based in Clearfield, Utah, he lives with his vibrant and ever-growing household of children, pets, and the ever-present family member or friend. His love for fantasy, mystery, and technology fuels his writing, where he explores the intersection of magic and modernity.
             </p>
             <p className="mb-4">
-                <em>Threads of Elseron: The Heart of the Loom – The Shadow Code Rises</em> is his debut novel, the first in a series that blends spellcraft with circuitry, memory with identity, and ancient secrets with futuristic threats.
+                <em>Threads of Elseron: The Heart of the Loom – The Shadow Circuit Rises</em> is his debut novel, the first in a series that blends spellcraft with circuitry, memory with identity, and ancient secrets with futuristic threats.
             </p>
             <p>
                 When he’s not writing or wrangling code, Cole can be found reading epic fantasy, tinkering with new tech, or dreaming up the next twist in Elseron’s ever-expanding tapestry.
             </p>
+            <div className="mt-6">
+                <AmazonAuthorLink placement="about" className="inline-flex rounded-lg bg-slate-900 px-5 py-3 text-sm font-bold text-white hover:bg-slate-800" />
+            </div>
         </section>
     );
 }

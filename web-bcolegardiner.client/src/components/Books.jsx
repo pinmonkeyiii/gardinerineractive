@@ -1,3 +1,4 @@
+import AmazonAuthorLink from "./AmazonAuthorLink";
 import React from "react";
 import { Link } from "react-router-dom";
 import Seo from "./Seo";
@@ -11,6 +12,7 @@ export default function Books() {
                 <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-700">Books by B. Cole Gardiner</p>
                 <h1 className="mt-3 text-4xl font-black text-slate-950 sm:text-5xl">Stories worth getting lost in.</h1>
                 <p className="mt-4 max-w-3xl text-lg text-slate-700">Explore fantasy, mystery, and horror worlds where memories and secrets change everything.</p>
+                <AmazonAuthorLink placement="books" className="mt-5 inline-flex rounded-lg border border-cyan-700 px-5 py-3 text-sm font-bold text-cyan-800 hover:bg-cyan-50" />
                 <div className="mt-10 grid gap-6 md:grid-cols-2">
                     <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
                         <img src="/heart-of-the-loom-cover.png" alt="The Heart of the Loom cover" className="h-64 max-w-full rounded-lg object-contain" loading="lazy" />

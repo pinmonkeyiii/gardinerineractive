@@ -42,3 +42,12 @@ export function trackGameStoreClick(game, placement, linkUrl) {
         link_url: linkUrl,
     });
 }
+
+// Measures visits to the author page, not confirmed Amazon follows.
+export function trackAmazonAuthorClick(placement) {
+    gtag("event", "amazon_author_click", {
+        link_url: "https://www.amazon.com/author/bcolegardiner",
+        link_text: "Follow me on Amazon",
+        placement,
+    });
+}

@@ -1,3 +1,4 @@
+import AmazonAuthorLink from "./AmazonAuthorLink";
 import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import bookCover from "/heart-of-the-loom-cover.png";
@@ -251,13 +252,14 @@ export default function HeartOfTheLoom() {
                         <p className="mt-4 text-lg leading-8 text-slate-300">
                             B. Cole Gardiner is a software development manager by day and a storyteller by night. His writing explores the intersection of fantasy, mystery, memory, identity, and technology.
                         </p>
-                        <div className="mt-6">
+                        <div className="mt-6 flex flex-wrap gap-3">
                             <Link
                                 to="/about"
                                 className="inline-flex items-center justify-center rounded-lg border border-white/25 px-5 py-3 text-sm font-bold text-white hover:bg-white/10"
                             >
                                 More About Cole
                             </Link>
+                            <AmazonAuthorLink placement="heart_of_the_loom" className="inline-flex items-center justify-center rounded-lg bg-cyan-200 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-cyan-100" />
                         </div>
                     </div>
                 </div>

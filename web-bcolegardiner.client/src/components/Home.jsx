@@ -1,3 +1,4 @@
+import AmazonAuthorLink from "./AmazonAuthorLink";
 import React from "react";
 import { Link } from "react-router-dom";
 import siteIcon from "/Icon.png";
@@ -86,6 +87,7 @@ export default function Home() {
                         <div className="text-center">
                             <p className="text-sm font-bold uppercase tracking-[0.25em] text-cyan-700">Books by B. Cole Gardiner</p>
                             <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Stories of magic, memory, and dangerous secrets.</h2>
+                            <AmazonAuthorLink placement="homepage" className="mt-4 inline-flex font-bold text-cyan-800 hover:text-cyan-600" />
                         </div>
 
                         <div className="mt-8 grid gap-6 lg:grid-cols-2">
