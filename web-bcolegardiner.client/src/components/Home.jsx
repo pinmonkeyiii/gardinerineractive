@@ -91,10 +91,12 @@ export default function Home() {
                         </div>
 
                         <div className="mt-8 grid gap-6 lg:grid-cols-2">
-                            <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:flex sm:gap-6">
-                                <img src={bookCover} alt="The Heart of the Loom book cover" className="mx-auto h-64 rounded-xl border border-slate-200 object-cover shadow-md sm:mx-0" width="900" height="1350" />
+                            <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                                <div className="flex h-64 items-center justify-center rounded-xl border border-slate-200 bg-slate-100 p-3">
+                                    <img src={bookCover} alt="The Heart of the Loom book cover" className="h-full w-auto max-w-full rounded-md object-contain shadow-md" width="900" height="1350" />
+                                </div>
                                 <div>
-                                    <p className="mt-5 text-sm font-semibold uppercase tracking-wide text-cyan-700 sm:mt-0">Available now</p>
+                                    <p className="mt-5 text-sm font-semibold uppercase tracking-wide text-cyan-700">Available now</p>
                                     <h3 className="mt-2 text-2xl font-bold">The Heart of the Loom</h3>
                                     <p className="mt-2 text-slate-700">A YA fantasy adventure where ancient magic, coding, memory, and the Shadow Code collide.</p>
                                     <Link to="/heart-of-the-loom" className="mt-5 inline-flex font-bold text-cyan-800 hover:text-cyan-600">Explore the book →</Link>
