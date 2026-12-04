@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import AmazonAuthorLink from "./AmazonAuthorLink";
 import React from "react";
 import authorPhoto from "/public/author-photo.png";
@@ -16,6 +17,9 @@ export default function About() {
             </p>
             <p className="mb-4">
                 <em>Threads of Elseron: The Heart of the Loom – The Shadow Circuit Rises</em> is his debut novel, the first in a series that blends spellcraft with circuitry, memory with identity, and ancient secrets with futuristic threats.
+            </p>
+            <p className="mb-4">
+                With <Link to="/books/nora" className="font-semibold text-emerald-800 hover:underline">Nora’s Christmas Bell</Link>, he also explores children’s picture books, sharing gentle stories of kindness, family traditions, and childhood wonder.
             </p>
             <p>
                 When he’s not writing or wrangling code, Cole can be found reading epic fantasy, tinkering with new tech, or dreaming up the next twist in Elseron’s ever-expanding tapestry.

@@ -10,6 +10,7 @@ import Privacy from "./components/Privacy";
 import LettriisPreregister from "./components/LettriisPreregister";
 import HeartOfTheLoom from "./components/HeartOfTheLoom";
 import Books from "./components/Books";
+import NoraBooks, { NoraBookDetail } from "./components/NoraBooks";
 import Lexoria from "./components/Lexoria";
 import ShipThatEatsSecrets from "./components/ShipThatEatsSecrets";
 import FantasyInfluenceBooksArticle from "./components/FantasyInfluenceBooksArticle";
@@ -36,6 +37,8 @@ function App() {
                         <Route path="/lettriis" element={<LettriisPreregister />} />
                         <Route path="/lettriis/preregister" element={<LettriisPreregister />} />
                         <Route path="/books" element={<Books />} />
+                        <Route path="/books/nora" element={<NoraBooks />} />
+                        <Route path="/books/nora/:slug" element={<NoraBookDetail />} />
                         <Route path="/heart-of-the-loom" element={<HeartOfTheLoom />} />
                         <Route path="/books/heart-of-the-loom" element={<HeartOfTheLoom />} />
                         <Route path="/lexoria" element={<Lexoria />} />

@@ -1,3 +1,5 @@
+import { NoraCard } from "./NoraBooks";
+import { noraBooks } from "../lib/noraBooks";
 import AmazonAuthorLink from "./AmazonAuthorLink";
 import React from "react";
 import { Link } from "react-router-dom";
@@ -12,7 +14,7 @@ export default function Home() {
         <>
             <Seo
                 title="Author and Indie Game Developer"
-                description="Official site of B. Cole Gardiner and Gardiner Interactive, creator of Naughty List, Lettriis, Lexoria, The Heart of the Loom, and The Ship That Eats Secrets."
+                description="Official site of B. Cole Gardiner and Gardiner Interactive, creator of Naughty List, Lettriis, Lexoria, The Heart of the Loom, Nora’s Christmas Bell, and The Ship That Eats Secrets."
                 path="/"
             />
             <section className="px-4 py-12 sm:py-16">
@@ -23,6 +25,7 @@ export default function Home() {
                         <p className="mt-4 max-w-3xl text-base text-slate-700 sm:text-lg">Books, games, and imaginative worlds from author and software developer B. Cole Gardiner.</p>
                         <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center">
                             <a href="#games" className="rounded-lg bg-slate-900 px-5 py-3 text-sm font-semibold text-white hover:bg-slate-800">Explore the Games</a>
+                            <Link to="/books/nora" className="rounded-lg border border-emerald-700 bg-amber-50 px-5 py-3 text-sm font-semibold text-emerald-900 hover:bg-amber-100">New: Meet Nora</Link>
                             <a href="#books" className="rounded-lg border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-900 hover:bg-slate-50">Explore the Books</a>
                         </div>
                     </div>
@@ -86,11 +89,12 @@ export default function Home() {
                     <section id="books" className="mt-16 scroll-mt-24">
                         <div className="text-center">
                             <p className="text-sm font-bold uppercase tracking-[0.25em] text-cyan-700">Books by B. Cole Gardiner</p>
-                            <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Stories of magic, memory, and dangerous secrets.</h2>
+                            <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">From childhood wonder to worlds of magic and mystery.</h2>
                             <AmazonAuthorLink placement="homepage" className="mt-4 inline-flex font-bold text-cyan-800 hover:text-cyan-600" />
                         </div>
 
                         <div className="mt-8 grid gap-6 lg:grid-cols-2">
+                            <NoraCard book={noraBooks[0]} placement="homepage" />
                             <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
                                 <div className="flex h-64 items-center justify-center rounded-xl border border-slate-200 bg-slate-100 p-3">
                                     <img src={bookCover} alt="The Heart of the Loom book cover" className="h-full w-auto max-w-full rounded-md object-contain shadow-md" width="900" height="1350" />
@@ -103,7 +107,7 @@ export default function Home() {
                                 </div>
                             </article>
 
-                            <article className="rounded-2xl border border-slate-800 bg-slate-950 p-6 text-white shadow-sm">
+                            <article className="rounded-2xl border border-slate-800 bg-slate-950 p-6 text-white shadow-sm lg:col-span-2">
                                 <div className="flex min-h-64 items-center justify-center rounded-xl border border-cyan-300/20 bg-gradient-to-b from-cyan-950 to-slate-950 px-6 text-center">
                                     <div><p className="text-xs font-bold uppercase tracking-[0.3em] text-cyan-300">Novel in progress</p><p className="mt-4 text-3xl font-black leading-tight">The Ship That Eats Secrets</p></div>
                                 </div>

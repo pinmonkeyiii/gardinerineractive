@@ -51,3 +51,8 @@ export function trackAmazonAuthorClick(placement) {
         placement,
     });
 }
+
+// Measures outbound book shopping intent, not confirmed purchases.
+export function trackBookStoreClick(book, placement, linkUrl) {
+    gtag("event", "book_store_click", { book, placement, store: "Amazon", link_url: linkUrl });
+}
