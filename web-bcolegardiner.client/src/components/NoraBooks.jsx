@@ -16,7 +16,7 @@ export function NoraCard({ book, placement }) {
         <Link to={`/books/nora/${book.slug}`} className="flex h-64 items-center justify-center rounded-xl bg-amber-100 p-3">
             <img src={book.image} alt={`${book.title} illustration`} className="h-full max-w-full rounded-md object-contain shadow-md" loading="lazy" />
         </Link>
-        <p className="mt-5 text-sm font-bold uppercase tracking-wide text-emerald-800">Available now · {book.age}</p>
+        <p className="mt-5 text-sm font-bold uppercase tracking-wide text-emerald-800">{book.availability || "Available now"} · {book.age}</p>
         <h3 className="mt-2 text-2xl font-bold text-slate-950">{book.title}</h3>
         <p className="mt-3 text-slate-700">{book.description}</p>
         <div className="mt-5 flex flex-wrap items-center gap-4">
@@ -55,11 +55,16 @@ export function NoraBookDetail() {
             <div className="mt-6 grid items-center gap-8 rounded-2xl border border-amber-200 bg-amber-50 p-6 md:grid-cols-2 sm:p-10">
                 <img src={book.image} alt={`${book.title} illustration`} className="mx-auto max-h-[520px] w-full rounded-lg object-contain" />
                 <div>
-                    <p className="text-sm font-bold uppercase tracking-widest text-emerald-800">Available now · {book.age}</p>
+                    <p className="text-sm font-bold uppercase tracking-widest text-emerald-800">{book.availability || "Available now"} · {book.age}</p>
                     <h1 className="mt-3 text-4xl font-black text-slate-950">{book.title}</h1>
                     <p className="mt-3 font-semibold text-slate-700">By B. Cole Gardiner</p>
-                    <p className="mt-5 text-lg text-slate-700">{book.description}</p>
-                    <p className="mt-4 text-slate-700">A cozy read-aloud for families to share during the holidays.</p>
+                    {book.fullDescription ? <>
+                        <p className="mt-5 text-lg font-semibold text-slate-900">{book.headline}</p>
+                        {book.fullDescription.map((paragraph, index) => <p key={index} className="mt-4 text-slate-700">{paragraph}</p>)}
+                    </> : <>
+                        <p className="mt-5 text-lg text-slate-700">{book.description}</p>
+                        <p className="mt-4 text-slate-700">A cozy read-aloud for families to share during the holidays.</p>
+                    </>}
                     <div className="mt-6 flex flex-wrap items-center gap-4"><BuyLink book={book} placement="nora_book_detail" /><AmazonAuthorLink placement="nora_book_detail" className="font-bold text-emerald-800 hover:underline" /></div>
                 </div>
             </div>

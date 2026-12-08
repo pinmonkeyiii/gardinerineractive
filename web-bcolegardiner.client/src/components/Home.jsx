@@ -94,7 +94,7 @@ export default function Home() {
                         </div>
 
                         <div className="mt-8 grid gap-6 lg:grid-cols-2">
-                            <NoraCard book={noraBooks[0]} placement="homepage" />
+                            {noraBooks.map(book => <NoraCard key={book.slug} book={book} placement="homepage" />)}
                             <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
                                 <div className="flex h-64 items-center justify-center rounded-xl border border-slate-200 bg-slate-100 p-3">
                                     <img src={bookCover} alt="The Heart of the Loom book cover" className="h-full w-auto max-w-full rounded-md object-contain shadow-md" width="900" height="1350" />
@@ -107,7 +107,7 @@ export default function Home() {
                                 </div>
                             </article>
 
-                            <article className="rounded-2xl border border-slate-800 bg-slate-950 p-6 text-white shadow-sm lg:col-span-2">
+                            <article className="rounded-2xl border border-slate-800 bg-slate-950 p-6 text-white shadow-sm">
                                 <div className="flex min-h-64 items-center justify-center rounded-xl border border-cyan-300/20 bg-gradient-to-b from-cyan-950 to-slate-950 px-6 text-center">
                                     <div><p className="text-xs font-bold uppercase tracking-[0.3em] text-cyan-300">Novel in progress</p><p className="mt-4 text-3xl font-black leading-tight">The Ship That Eats Secrets</p></div>
                                 </div>
