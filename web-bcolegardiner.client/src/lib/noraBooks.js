@@ -12,7 +12,7 @@ export const noraBooks = [
         title: "Nora’s Crooked Star",
         image: "/noras-crooked-star-art.jpg",
         age: "Ages 4–7",
-        availability: "Kindle available · Paperback coming soon",
+        availability: "Paperback & Kindle",
         description: "A cozy Christmas read-aloud about homemade gifts, the people who remember our favorite colors, and the joy of being thought of.",
         headline: "Grandma remembered Nora’s favorite color. But what will she think of Nora’s crooked Christmas gift?",
         fullDescription: [
